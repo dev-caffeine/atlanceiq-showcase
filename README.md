@@ -10,6 +10,16 @@ I designed and built it end to end: web app, mobile app, backend and AI pipeline
 
 > The source is private. This repo is a showcase of what it is and how it's built.
 
+## Screenshots
+![Landing page hero](docs/hero.jpg)
+*Landing page: "UPSC begins on the map. Not the textbook."*
+
+![Interactive India map](docs/map-learning.jpg)
+*Map-first learning: click a region to unlock linked topics, PYQs and current affairs.*
+
+![Platform features](docs/features.jpg)
+*Six core features: map, AI MCQ generator, current affairs mapper, PYQ intelligence, performance dossier and syllabus graph.*
+
 ## Features
 - **Interactive India map:** tap a region to see linked syllabus topics, previous-year questions (PYQs), current affairs and notes
 - **AI MCQ generator:** questions built from the learner's weak areas, current events and PYQ patterns
